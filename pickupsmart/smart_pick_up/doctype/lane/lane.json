@@ -1,0 +1,114 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-31 18:00:13.176254",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "lane_details_section",
+  "campus",
+  "lane",
+  "identifier",
+  "value",
+  "camera_serial",
+  "active",
+  "section_break_dxlw",
+  "table_bfad",
+  "lane_schedules_tab",
+  "table_zrur"
+ ],
+ "fields": [
+  {
+   "fieldname": "lane_details_section",
+   "fieldtype": "Section Break",
+   "label": "Lane Details"
+  },
+  {
+   "fieldname": "campus",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Campus",
+   "options": "Campus",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lane",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lane",
+   "reqd": 1
+  },
+  {
+   "fieldname": "identifier",
+   "fieldtype": "Select",
+   "label": "Identifier",
+   "options": "RFID\nQR Code\nBar Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "value",
+   "fieldtype": "Data",
+   "label": "Value",
+   "reqd": 1
+  },
+  {
+   "fieldname": "camera_serial",
+   "fieldtype": "Data",
+   "label": "Camera Serial"
+  },
+  {
+   "default": "0",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active"
+  },
+  {
+   "fieldname": "table_bfad",
+   "fieldtype": "Table",
+   "options": "Lane Schedules"
+  },
+  {
+   "fieldname": "section_break_dxlw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "lane_schedules_tab",
+   "fieldtype": "Tab Break",
+   "label": "Lane Schedules"
+  },
+  {
+   "fieldname": "table_zrur",
+   "fieldtype": "Table",
+   "options": "Lane Schedules"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-03 12:17:58.663061",
+ "modified_by": "Administrator",
+ "module": "Smart Pick Up",
+ "name": "Lane",
+ "owner": "mhkhazi@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "lane"
+}

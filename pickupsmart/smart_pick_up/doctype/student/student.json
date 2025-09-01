@@ -1,0 +1,189 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "creation": "2025-08-24 13:49:09.208743",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "student_information_section",
+  "student_number",
+  "campus_code",
+  "first_name",
+  "last_name",
+  "grade",
+  "roll_no",
+  "section",
+  "gender",
+  "smart_pick",
+  "lane",
+  "column_break_7pyb",
+  "dob",
+  "school_status",
+  "addr",
+  "city",
+  "state",
+  "zip",
+  "vehicle_association_tab",
+  "vehicle_association_section",
+  "studentvehicleassociation"
+ ],
+ "fields": [
+  {
+   "fieldname": "student_information_section",
+   "fieldtype": "Section Break",
+   "label": "Student Information"
+  },
+  {
+   "fieldname": "student_number",
+   "fieldtype": "Data",
+   "label": "Student Number",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "campus_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Campus Code",
+   "options": "Campus",
+   "reqd": 1
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "label": "Grade",
+   "link_filters": "[[\"Grade\",\"campus\",\"=\",\"eval: doc.campus_code\"]]",
+   "options": "Grade",
+   "reqd": 1
+  },
+  {
+   "fieldname": "roll_no",
+   "fieldtype": "Int",
+   "label": "Roll No"
+  },
+  {
+   "fieldname": "section",
+   "fieldtype": "Link",
+   "label": "Section",
+   "link_filters": "[[\"Section\",\"grade\",\"=\",\"eval: doc.grade\"]]",
+   "options": "Section",
+   "reqd": 1
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "Unspecified\nMale\nFemale\nOther",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "smart_pick",
+   "fieldtype": "Check",
+   "label": "Smart Pick",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lane",
+   "fieldtype": "Link",
+   "label": "Lane",
+   "link_filters": "[[\"Lane\",\"campus\",\"=\",\"eval: doc.campus_code\"]]",
+   "mandatory_depends_on": "eval:doc.smart_pick == \"1\"",
+   "options": "Lane"
+  },
+  {
+   "fieldname": "column_break_7pyb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dob",
+   "fieldtype": "Date",
+   "label": "DOB"
+  },
+  {
+   "fieldname": "school_status",
+   "fieldtype": "Select",
+   "label": "School Status",
+   "options": "Active\nGraduate\nDrop\nNot Attending",
+   "reqd": 1
+  },
+  {
+   "fieldname": "addr",
+   "fieldtype": "Data",
+   "label": "Addr"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "label": "State",
+   "options": "State"
+  },
+  {
+   "fieldname": "zip",
+   "fieldtype": "Data",
+   "label": "Zip"
+  },
+  {
+   "fieldname": "vehicle_association_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vehicle Association"
+  },
+  {
+   "fieldname": "vehicle_association_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "studentvehicleassociation",
+   "fieldtype": "Table",
+   "label": "StudentVehicleAssociation",
+   "options": "Student Vehicle Association"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-03 12:18:59.450342",
+ "modified_by": "Administrator",
+ "module": "Smart Pick Up",
+ "name": "Student",
+ "owner": "mhkhazi@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "student_number"
+}

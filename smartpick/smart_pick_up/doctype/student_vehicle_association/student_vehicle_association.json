@@ -1,0 +1,43 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-10 18:02:22.534976",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "identifier",
+  "value"
+ ],
+ "fields": [
+  {
+   "fieldname": "identifier",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Identifier",
+   "options": "RFID\nQR Code\nBar Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "value",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Value",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-09-10 18:03:21.576444",
+ "modified_by": "Administrator",
+ "module": "Smart Pick up",
+ "name": "Student Vehicle Association",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,131 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-10 17:51:54.630477",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "lane_details_section",
+  "campus",
+  "lane",
+  "identifier",
+  "entry",
+  "entrycamera",
+  "midscanner",
+  "midcamera",
+  "exit",
+  "exitcamera",
+  "active",
+  "lane_schedules_tab",
+  "table_zrur"
+ ],
+ "fields": [
+  {
+   "fieldname": "lane_details_section",
+   "fieldtype": "Section Break",
+   "label": "Lane Details"
+  },
+  {
+   "fieldname": "campus",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Campus",
+   "options": "Campus",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lane",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lane",
+   "reqd": 1
+  },
+  {
+   "fieldname": "identifier",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Identifier",
+   "options": "RFID\nQR Code\nBar Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "entry",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Entry",
+   "reqd": 1
+  },
+  {
+   "fieldname": "entrycamera",
+   "fieldtype": "Data",
+   "label": "Entry Camera",
+   "reqd": 1
+  },
+  {
+   "fieldname": "midscanner",
+   "fieldtype": "Data",
+   "label": "Mid Scanner"
+  },
+  {
+   "fieldname": "midcamera",
+   "fieldtype": "Data",
+   "label": "Mid Camera"
+  },
+  {
+   "fieldname": "exit",
+   "fieldtype": "Data",
+   "label": "Exit",
+   "reqd": 1
+  },
+  {
+   "fieldname": "exitcamera",
+   "fieldtype": "Data",
+   "label": "Exit Camera",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active"
+  },
+  {
+   "fieldname": "lane_schedules_tab",
+   "fieldtype": "Tab Break",
+   "label": "Lane Schedules"
+  },
+  {
+   "fieldname": "table_zrur",
+   "fieldtype": "Table",
+   "options": "Lane Schedules"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-10 18:01:16.346200",
+ "modified_by": "Administrator",
+ "module": "Smart Pick up",
+ "name": "Lane",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "lane"
+}
